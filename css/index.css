@@ -5,6 +5,8 @@ body {
     min-height: 100vh;
     font-family: Arial, sans-serif;
     color: #fff;
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -19,6 +21,15 @@ body {
 }
 
                         /*SEARCH BAR STYLES*/
+.search-header {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    padding: 24px 16px 0;
+}
+
 .container {
     position: relative;
     background: linear-gradient(135deg, rgb(179, 208, 253) 0%, rgb(164, 202, 248) 100%);
@@ -115,22 +126,19 @@ body {
 }
 
 .weather-content {
-    min-height: 100vh;
+    flex: 1;
     box-sizing: border-box;
     display: grid;
     align-content: center;
     justify-items: center;
     gap: 24px;
-    padding: 80px 16px 24px;
+    padding: 24px 16px;
     position: relative;
 }
 
 .page-title {
-    position: absolute;
-    top: 16px;
-    right: 16px;
     margin: 0;
-    text-align: right;
+    text-align: center;
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
     font-family: "BBH Bartle", sans-serif;
     font-weight: 400;
@@ -269,13 +277,8 @@ body {
 }
 
 @media (max-width: 480px) {
-  .page-title {
-    top: 12px;
-    right: 12px;
-  }
-
-  .weather-content {
-    padding-top: 90px;
+  .search-header {
+    padding-top: 16px;
   }
 }
 
